@@ -9,10 +9,15 @@
 
 .nav-bar a {
     text-decoration: none;
+<<<<<<< HEAD
     color: green
+=======
+    color: blue
+>>>>>>> experiment/color
     font-size: 18px;
 }
 
 .nav-bar a:hover {
     color: blue;
 }
+
